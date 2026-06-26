@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  scroll-behavior: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+::selection {
+  background: #c95831;
+  color: #fff;
+}
+
+.section-pad {
+  @apply px-5 py-20 sm:px-8 lg:px-12 lg:py-28;
+}
+
+.container-resort {
+  @apply mx-auto max-w-7xl;
+}
+
+.eyebrow {
+  @apply text-xs font-bold uppercase tracking-[0.22em] text-terracotta;
+}
+
+.heading-xl {
+  @apply font-display text-4xl leading-tight text-jungle sm:text-5xl lg:text-6xl;
+}
+
+.heading-lg {
+  @apply font-display text-3xl leading-tight text-jungle sm:text-4xl lg:text-5xl;
+}
+
+.body-copy {
+  @apply text-base leading-8 text-ink/70 sm:text-lg;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-terracotta px-6 py-3 text-sm font-bold text-white shadow-lift transition duration-300 hover:-translate-y-0.5 hover:bg-ember focus:outline-none focus:ring-4 focus:ring-terracotta/25;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/55 bg-white/15 px-6 py-3 text-sm font-bold text-white backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white/25 focus:outline-none focus:ring-4 focus:ring-white/30;
+}
+
+.btn-light {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-jungle/10 bg-white px-6 py-3 text-sm font-bold text-jungle shadow-lift transition duration-300 hover:-translate-y-0.5 hover:border-terracotta/30 hover:text-terracotta focus:outline-none focus:ring-4 focus:ring-terracotta/20;
+}
+
+.image-mask {
+  clip-path: inset(0 round 1.5rem);
+}
